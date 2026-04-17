@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs uniques choisies par Mouad -->
+    <color name="primary_mouad">#2E7D32</color> <!-- Vert forêt profond -->
+    <color name="secondary_mouad">#FF8F00</color> <!-- Orange ambre vibrant -->
+    <color name="background_mouad">#F5F5F5</color> <!-- Gris très clair -->
+    <color name="text_mouad">#212121</color> <!-- Noir charbon -->
+    <color name="signature_mouad">#757575</color> <!-- Gris signature -->
+    <color name="white">#FFFFFF</color>
+</resources>
